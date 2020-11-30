@@ -4,3 +4,15 @@
 [submodule "Technik-Wiki-Entwicklung"]
 	path = datapacks/Technik-Wiki-Entwicklung
 	url = https://github.com/MinecraftTechnikWiki/Technik-Wiki-Entwicklung
+[submodule "Seeverkehrsanlagen"]
+	path = datapacks/Seeverkehrsanlagen
+	url = https://github.com/MinecraftTechnikWiki/Seeverkehrsanlagen
+[submodule "Strassenverkehrsanlagen"]
+	path = datapacks/Strassenverkehrsanlagen
+	url = https://github.com/MinecraftTechnikWiki/Strassenverkehrsanlagen
+[submodule "Verkehrsanlagen"]
+	path = datapacks/Verkehrsanlagen
+	url = https://github.com/MinecraftTechnikWiki/Verkehrsanlagen
+[submodule "Systeme"]
+	path = datapacks/Systeme
+	url = https://github.com/MinecraftTechnikWiki/Systeme
