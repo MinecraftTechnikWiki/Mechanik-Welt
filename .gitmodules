@@ -16,3 +16,6 @@
 [submodule "Systeme"]
 	path = datapacks/Systeme
 	url = https://github.com/MinecraftTechnikWiki/Systeme
+[submodule "Maschinen"]
+	path = datapacks/Maschinen
+	url = https://github.com/MinecraftTechnikWiki/Maschinen
